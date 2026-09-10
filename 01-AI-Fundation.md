@@ -10,7 +10,10 @@
 
 # 1. Introduction to AI
 
-<img width="931" height="462" alt="Screenshot from 2026-09-10 09-10-14" src="https://github.com/user-attachments/assets/39671df7-481c-404c-99f7-e68aa99c5e47" />
+<img width="931" height="462" alt="Screenshot from 2026-09-10 09-10-14" src="https://github.com/user-attachments/assets/71af1d07-b0ef-4666-a980-a20ce9431e5a" />
+
+<img width="1614" height="803" alt="Screenshot from 2026-09-10 09-10-40" src="https://github.com/user-attachments/assets/10be8e09-22a9-4fc9-843c-dc761fbada3c" />
+
 
 
 # 2. AI - Tasks and Data
