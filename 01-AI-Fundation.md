@@ -52,3 +52,31 @@
 
 # 3. AI vs ML vs DL
 
+<img width="1598" height="460" alt="Screenshot from 2026-09-10 09-25-22" src="https://github.com/user-attachments/assets/144acf86-0367-4a59-af54-40d2acbdb50f" />
+
+<img width="1481" height="801" alt="Screenshot from 2026-09-10 09-25-59" src="https://github.com/user-attachments/assets/754709db-c6b0-48c7-8168-e7f3739c1b53" />
+
+<img width="1500" height="868" alt="Screenshot from 2026-09-10 09-26-25" src="https://github.com/user-attachments/assets/80c24616-6c65-4e74-af9d-8e5010584ce1" />
+
+<img width="1457" height="479" alt="Screenshot from 2026-09-10 09-26-48" src="https://github.com/user-attachments/assets/a4c520d1-f0dc-4c9e-bee3-7f40a9828893" />
+
+<img width="1525" height="779" alt="Screenshot from 2026-09-10 09-27-19" src="https://github.com/user-attachments/assets/7c41ba38-6935-4d32-8c6d-65ae286ecdfd" />
+
+<img width="1525" height="779" alt="Screenshot from 2026-09-10 09-27-42" src="https://github.com/user-attachments/assets/1488b0f6-abd1-4809-9e73-053f1aff77c5" />
+
+<img width="1491" height="477" alt="Screenshot from 2026-09-10 09-28-02" src="https://github.com/user-attachments/assets/97b14413-437b-4818-bc63-ec9439fe7c8d" />
+
+<img width="1586" height="698" alt="Screenshot from 2026-09-10 09-28-28" src="https://github.com/user-attachments/assets/23c09174-f43b-479f-a569-aace18983355" />
+
+<img width="1596" height="796" alt="Screenshot from 2026-09-10 09-29-00" src="https://github.com/user-attachments/assets/6a26072a-bdf3-4118-b1af-aab665679efa" />
+
+<img width="1406" height="459" alt="Screenshot from 2026-09-10 09-29-15" src="https://github.com/user-attachments/assets/d75398f1-dee2-4b10-920d-09c2addcdbea" />
+
+<img width="1526" height="814" alt="Screenshot from 2026-09-10 09-29-37" src="https://github.com/user-attachments/assets/1d442e59-cbbe-472d-90d4-11ebec733d66" />
+
+<img width="1544" height="808" alt="Screenshot from 2026-09-10 09-29-59" src="https://github.com/user-attachments/assets/755e8eaa-4b1a-4812-bbe5-935983a95e39" />
+
+<img width="1572" height="808" alt="Screenshot from 2026-09-10 09-30-13" src="https://github.com/user-attachments/assets/9c402464-45db-4311-aa2f-c1e601b52994" />
+
+<img width="1572" height="808" alt="Screenshot from 2026-09-10 09-30-29" src="https://github.com/user-attachments/assets/f6a7f328-60fa-4460-8ff7-3570f7bb6557" />
+
