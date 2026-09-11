@@ -57,5 +57,8 @@
 <img width="1539" height="808" alt="Screenshot from 2026-09-11 13-41-53" src="https://github.com/user-attachments/assets/85e57a7e-c22d-477c-9a2b-57c286fa060a" />
 
 # 4. GPUs and Superclusters in OCI
+
+<img width="1539" height="808" alt="Screenshot from 2026-09-11 13-52-27" src="https://github.com/user-attachments/assets/91c3f791-bd82-4a5d-8eaf-2621157cfb0c" />
+
 # 5. Responsible AI
 
