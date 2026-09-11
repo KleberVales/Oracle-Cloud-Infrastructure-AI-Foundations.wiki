@@ -47,6 +47,17 @@
 
 # 3. Supervised Learning - Classification
 
+<img width="1491" height="798" alt="Screenshot from 2026-09-11 09-11-31" src="https://github.com/user-attachments/assets/8ab00dc2-08d6-4538-bd7a-5e590999c260" />
+
+<img width="1488" height="813" alt="Screenshot from 2026-09-11 09-11-48" src="https://github.com/user-attachments/assets/ccd55188-aa7c-4438-bec8-8d2e9a83ccbe" />
+
+<img width="1488" height="813" alt="Screenshot from 2026-09-11 09-12-11" src="https://github.com/user-attachments/assets/3a07159d-5955-4470-8284-25311b398f71" />
+
+<img width="1488" height="813" alt="Screenshot from 2026-09-11 09-12-20" src="https://github.com/user-attachments/assets/ce76844c-64c5-49b9-b907-efb641b21691" />
+
+<img width="1408" height="759" alt="Screenshot from 2026-09-11 09-12-47" src="https://github.com/user-attachments/assets/cb09a58a-ae88-42ff-879f-e3628e186e58" />
+
+
 # 4. Unsupervised Learning
 
 # 5. Reinforcement Learning
