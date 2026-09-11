@@ -60,6 +60,21 @@
 
 # 4. Unsupervised Learning
 
+<img width="1518" height="794" alt="Screenshot from 2026-09-11 09-18-59" src="https://github.com/user-attachments/assets/bc059836-4c1d-4d03-a85d-04e904730f6c" />
+
+<img width="1567" height="810" alt="Screenshot from 2026-09-11 09-19-15" src="https://github.com/user-attachments/assets/3414f90e-49ba-4b8e-a28c-f8a66bc8faee" />
+
+<img width="1567" height="810" alt="Screenshot from 2026-09-11 09-19-27" src="https://github.com/user-attachments/assets/3f431387-6e1b-4642-bfc0-13e5b1190bbe" />
+
+<img width="1567" height="810" alt="Screenshot from 2026-09-11 09-19-38" src="https://github.com/user-attachments/assets/b56b1dce-bba3-46ea-ab74-d4073a092023" />
+
+<img width="1567" height="810" alt="Screenshot from 2026-09-11 09-19-48" src="https://github.com/user-attachments/assets/fa4e45aa-353b-4700-aafc-7241ca009e88" />
+
+<img width="1567" height="810" alt="Screenshot from 2026-09-11 09-19-55" src="https://github.com/user-attachments/assets/6f22a145-1d61-45af-b126-069741d6b6ed" />
+
+<img width="1567" height="810" alt="Screenshot from 2026-09-11 09-20-16" src="https://github.com/user-attachments/assets/b5b09116-c4f0-4b50-b932-5787e6e3e203" />
+
+
 # 5. Reinforcement Learning
 
 
