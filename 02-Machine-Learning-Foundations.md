@@ -77,4 +77,17 @@
 
 # 5. Reinforcement Learning
 
+<img width="1496" height="607" alt="Screenshot from 2026-09-11 09-21-55" src="https://github.com/user-attachments/assets/3374a803-a14b-40b3-8f4b-58f867e7c068" />
+
+<img width="1302" height="757" alt="Screenshot from 2026-09-11 09-22-14" src="https://github.com/user-attachments/assets/74647082-5576-4a66-a15f-f80ba130b4f9" />
+
+<img width="1496" height="795" alt="Screenshot from 2026-09-11 09-22-41" src="https://github.com/user-attachments/assets/924b57ce-d98c-4a7a-acf8-92b522aa4e2f" />
+
+<img width="1496" height="795" alt="Screenshot from 2026-09-11 09-22-53" src="https://github.com/user-attachments/assets/fd6a5c4f-0cef-4d3c-ab6f-8c7c1ccdf1ae" />
+
+<img width="1496" height="795" alt="Screenshot from 2026-09-11 09-23-02" src="https://github.com/user-attachments/assets/20f6b64c-e1ad-4fac-a33d-10bf841e3d8b" />
+
+<img width="1496" height="795" alt="Screenshot from 2026-09-11 09-23-14" src="https://github.com/user-attachments/assets/8ae5cebf-1a91-4c82-8f89-0a970ec032da" />
+
+
 
