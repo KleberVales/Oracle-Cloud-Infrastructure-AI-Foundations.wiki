@@ -45,6 +45,17 @@
 <img width="1593" height="820" alt="Screenshot from 2026-09-11 13-36-41" src="https://github.com/user-attachments/assets/6447dae3-928e-45d1-a196-8ca02ba5f723" />
 
 # 3. AI Infrastructure
+
+<img width="1593" height="820" alt="Screenshot from 2026-09-11 13-39-35" src="https://github.com/user-attachments/assets/514c80a3-2fff-47d9-9904-ccb9898ee016" />
+
+<img width="1534" height="694" alt="Screenshot from 2026-09-11 13-39-54" src="https://github.com/user-attachments/assets/de72ba32-15b1-4e1f-baab-a2f5b485b71f" />
+
+<img width="1539" height="808" alt="Screenshot from 2026-09-11 13-41-10" src="https://github.com/user-attachments/assets/b9dd22d0-ed35-4a4e-8322-ec6ae5fb8241" />
+
+<img width="1539" height="808" alt="Screenshot from 2026-09-11 13-41-39" src="https://github.com/user-attachments/assets/1eb3d140-be37-42fa-8b8f-d1c14c726be1" />
+
+<img width="1539" height="808" alt="Screenshot from 2026-09-11 13-41-53" src="https://github.com/user-attachments/assets/85e57a7e-c22d-477c-9a2b-57c286fa060a" />
+
 # 4. GPUs and Superclusters in OCI
 # 5. Responsible AI
 
