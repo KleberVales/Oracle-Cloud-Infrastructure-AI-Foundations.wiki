@@ -50,4 +50,20 @@
 
 # 3. Deep Learning Models - CNN
 
+<img width="1569" height="814" alt="Screenshot from 2026-09-11 09-38-23" src="https://github.com/user-attachments/assets/a322b2ee-3448-4c69-93ca-be503367704b" />
+
+<img width="1569" height="814" alt="Screenshot from 2026-09-11 09-38-37" src="https://github.com/user-attachments/assets/64c2749b-116a-4e9a-bd89-0f39362fe361" />
+
+<img width="1508" height="822" alt="Screenshot from 2026-09-11 09-38-53" src="https://github.com/user-attachments/assets/1c702ee3-5a1c-46a5-b2fe-b0cf18b9bd78" />
+
+<img width="1553" height="815" alt="Screenshot from 2026-09-11 09-39-11" src="https://github.com/user-attachments/assets/b74aa246-9886-4921-aad2-fa635a12124d" />
+
+<img width="1553" height="815" alt="Screenshot from 2026-09-11 09-39-42" src="https://github.com/user-attachments/assets/53ddff47-fffc-42d4-8e31-d188d2c78e40" />
+
+<img width="1553" height="815" alt="Screenshot from 2026-09-11 09-39-54" src="https://github.com/user-attachments/assets/47f955a4-ccff-4138-a390-6a032d06b0bd" />
+
+<img width="1553" height="815" alt="Screenshot from 2026-09-11 09-40-05" src="https://github.com/user-attachments/assets/dfc0463f-0534-408c-87e5-85a028f4a883" />
+
+<img width="1553" height="815" alt="Screenshot from 2026-09-11 09-40-16" src="https://github.com/user-attachments/assets/401ef198-095d-4d68-8fcd-702f641c47d3" />
+
 
