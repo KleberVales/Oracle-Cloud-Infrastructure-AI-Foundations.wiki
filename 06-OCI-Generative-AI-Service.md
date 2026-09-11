@@ -12,6 +12,16 @@
 
 # 1. OCI Generative AI
 
+<img width="1570" height="824" alt="Screenshot from 2026-09-11 14-41-11" src="https://github.com/user-attachments/assets/052372ca-5165-4731-9a29-bb02a18341d3" />
+
+<img width="1570" height="824" alt="Screenshot from 2026-09-11 14-41-25" src="https://github.com/user-attachments/assets/e644f438-fec4-472f-866b-c0e9554e32c0" />
+
+<img width="1570" height="824" alt="Screenshot from 2026-09-11 14-42-16" src="https://github.com/user-attachments/assets/ff883988-c7ee-4e6c-a9f1-f45b98cacce0" />
+
+<img width="1570" height="824" alt="Screenshot from 2026-09-11 14-42-29" src="https://github.com/user-attachments/assets/8114ae0e-6e84-4156-a403-351236805795" />
+
+<img width="1570" height="824" alt="Screenshot from 2026-09-11 14-42-39" src="https://github.com/user-attachments/assets/73623da8-4ada-46c6-af76-b57d3356275c" />
+
 # 2. Vector Search
 
 # 3. Select AI
