@@ -28,6 +28,23 @@
 
 # 2. Supervised Learning - Regression
 
+<img width="1502" height="714" alt="Screenshot from 2026-09-11 09-06-10" src="https://github.com/user-attachments/assets/08bf11aa-b969-42bb-a2e5-f8a7c0664a88" />
+
+<img width="1280" height="753" alt="Screenshot from 2026-09-11 09-06-33" src="https://github.com/user-attachments/assets/f0a4ce1c-6d9e-47e2-b858-f8181d6fabc4" />
+
+<img width="1410" height="703" alt="Screenshot from 2026-09-11 09-06-51" src="https://github.com/user-attachments/assets/89841309-af34-4834-acd8-9857ab90f1e7" />
+
+<img width="1411" height="779" alt="Screenshot from 2026-09-11 09-07-18" src="https://github.com/user-attachments/assets/51a88c03-6e4e-4b2d-bf54-439589c6feee" />
+
+<img width="1524" height="838" alt="Screenshot from 2026-09-11 09-07-45" src="https://github.com/user-attachments/assets/018f06b9-997f-4069-a135-968c4f0c9caa" />
+
+<img width="1412" height="817" alt="Screenshot from 2026-09-11 09-08-14" src="https://github.com/user-attachments/assets/6fcc955f-4900-4c2d-b9fb-0ef729afacfc" />
+
+<img width="1487" height="663" alt="Screenshot from 2026-09-11 09-08-41" src="https://github.com/user-attachments/assets/f4ce3642-946c-4901-88b4-48fdc86b8083" />
+
+<img width="1349" height="777" alt="Screenshot from 2026-09-11 09-09-01" src="https://github.com/user-attachments/assets/19061272-9370-4e03-9c42-4e3e13ccb418" />
+
+
 # 3. Supervised Learning - Classification
 
 # 4. Unsupervised Learning
