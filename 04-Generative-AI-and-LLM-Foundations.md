@@ -46,7 +46,36 @@
 <img width="1601" height="798" alt="Screenshot from 2026-09-11 10-09-07" src="https://github.com/user-attachments/assets/20ceeba8-d3c9-4640-a331-4e9074b2a35d" />
 
 
-# 3. Transformers Part-1
+# 3. Transformers 
+
+<img width="1601" height="798" alt="Screenshot from 2026-09-11 10-19-17" src="https://github.com/user-attachments/assets/f7f2d7cf-f0df-4109-b698-2871fd80140e" />
+
+<img width="1601" height="798" alt="Screenshot from 2026-09-11 10-19-41" src="https://github.com/user-attachments/assets/fdab916a-b385-46cc-bf75-6669a1de7465" />
+
+<img width="1601" height="798" alt="Screenshot from 2026-09-11 10-19-58" src="https://github.com/user-attachments/assets/7b5ca741-c5d3-453f-a277-eba9f549eeaf" />
+
+<img width="1553" height="819" alt="Screenshot from 2026-09-11 10-20-15" src="https://github.com/user-attachments/assets/159903d6-17ac-48ca-aaa9-ac25f21ebefa" />
+
+<img width="1553" height="819" alt="Screenshot from 2026-09-11 10-20-27" src="https://github.com/user-attachments/assets/6f72e588-8895-4b50-b3b2-fea578a4d5e0" />
+
+<img width="1559" height="831" alt="Screenshot from 2026-09-11 10-20-46" src="https://github.com/user-attachments/assets/5b8aff13-5d44-43ca-9926-83a9b9e3ed32" />
+
+<img width="1507" height="804" alt="Screenshot from 2026-09-11 10-22-40" src="https://github.com/user-attachments/assets/06a96d3b-82ef-47ee-ad38-b5c2d1679b20" />
+
+<img width="1421" height="697" alt="Screenshot from 2026-09-11 10-23-00" src="https://github.com/user-attachments/assets/d083def8-953e-4758-8587-2884dcd3f490" />
+
+<img width="1500" height="825" alt="Screenshot from 2026-09-11 10-23-22" src="https://github.com/user-attachments/assets/05db5faf-7ff6-4025-bbcd-b4891d8f2189" />
+
+<img width="1576" height="789" alt="Screenshot from 2026-09-11 10-23-38" src="https://github.com/user-attachments/assets/e761bbb5-4c89-4209-9dea-3c42c199dc59" />
+
+<img width="1433" height="734" alt="Screenshot from 2026-09-11 10-23-53" src="https://github.com/user-attachments/assets/aadc2d6e-c14d-454f-9651-f7d2a8fc34a9" />
+
+<img width="1520" height="714" alt="Screenshot from 2026-09-11 10-24-08" src="https://github.com/user-attachments/assets/cdb20e57-31c5-4e28-a1e9-e9c6b320f549" />
+
+<img width="1520" height="714" alt="Screenshot from 2026-09-11 10-24-22" src="https://github.com/user-attachments/assets/f76e1bd1-706f-4adc-9942-f27d1b56c7c3" />
+
+<img width="1509" height="763" alt="Screenshot from 2026-09-11 10-24-34" src="https://github.com/user-attachments/assets/ff6df417-9320-468e-8694-138b72840929" />
+
 
 # 4. Prompt Engineering
 
