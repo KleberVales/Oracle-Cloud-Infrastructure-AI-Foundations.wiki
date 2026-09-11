@@ -34,4 +34,11 @@
 <img width="1585" height="837" alt="Screenshot from 2026-09-11 15-33-19" src="https://github.com/user-attachments/assets/db4bf7e8-410a-4429-bb48-9db2a2debabb" />
 
 # 3. Vision Intro
+
+<img width="1566" height="677" alt="Screenshot from 2026-09-11 15-37-06" src="https://github.com/user-attachments/assets/1b575056-011e-42ee-bcc6-8e422d12f082" />
+
+<img width="1616" height="739" alt="Screenshot from 2026-09-11 15-37-30" src="https://github.com/user-attachments/assets/02c279c0-6b5b-40a7-b5c1-67056a3935f5" />
+
+<img width="1624" height="794" alt="Screenshot from 2026-09-11 15-38-04" src="https://github.com/user-attachments/assets/09aebae8-4db8-4451-bc5c-45cf8e39c59f" />
+
 # 4. Document Understanding
