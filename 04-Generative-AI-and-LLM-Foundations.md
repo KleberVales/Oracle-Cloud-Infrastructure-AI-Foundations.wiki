@@ -33,6 +33,19 @@
 
 # 2. Introduction to Large Language Models
 
+<img width="1564" height="741" alt="Screenshot from 2026-09-11 10-07-36" src="https://github.com/user-attachments/assets/7c610a5a-e856-4e88-8034-15e6c7cde50f" />
+
+<img width="1510" height="763" alt="Screenshot from 2026-09-11 10-08-02" src="https://github.com/user-attachments/assets/02fc281f-e263-4447-9f11-6f567f799d03" />
+
+<img width="1570" height="797" alt="Screenshot from 2026-09-11 10-08-25" src="https://github.com/user-attachments/assets/985d7037-d436-45ed-9216-59c26b93b240" />
+
+<img width="1570" height="797" alt="Screenshot from 2026-09-11 10-08-38" src="https://github.com/user-attachments/assets/2492816c-204a-4dac-943b-3b9560a8ad56" />
+
+<img width="1570" height="797" alt="Screenshot from 2026-09-11 10-08-51" src="https://github.com/user-attachments/assets/b710b638-02a4-4e4d-b071-3bd1f961c166" />
+
+<img width="1601" height="798" alt="Screenshot from 2026-09-11 10-09-07" src="https://github.com/user-attachments/assets/20ceeba8-d3c9-4640-a331-4e9074b2a35d" />
+
+
 # 3. Transformers Part-1
 
 # 4. Prompt Engineering
