@@ -37,6 +37,17 @@
 
 # 2. Deep Learning Models-Sequence Models
 
+<img width="1581" height="849" alt="Screenshot from 2026-09-11 09-35-41" src="https://github.com/user-attachments/assets/f1692e0a-d098-4517-ab8b-45fc230c1b94" />
+
+<img width="1558" height="786" alt="Screenshot from 2026-09-11 09-36-02" src="https://github.com/user-attachments/assets/8712e465-e502-4bce-9ff6-b9b7c9eb47e1" />
+
+<img width="1558" height="786" alt="Screenshot from 2026-09-11 09-36-21" src="https://github.com/user-attachments/assets/c93b772c-c9ea-4e71-b9fc-bf4cb0ca53b3" />
+
+<img width="1558" height="786" alt="Screenshot from 2026-09-11 09-36-33" src="https://github.com/user-attachments/assets/d9aa760c-1ff6-4d94-a0f7-f244fea26b81" />
+
+<img width="1558" height="786" alt="Screenshot from 2026-09-11 09-36-47" src="https://github.com/user-attachments/assets/b19a7286-2b4e-4bee-aa48-dc12378d4716" />
+
+
 # 3. Deep Learning Models - CNN
 
 
