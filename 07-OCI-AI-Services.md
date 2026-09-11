@@ -42,3 +42,6 @@
 <img width="1624" height="794" alt="Screenshot from 2026-09-11 15-38-04" src="https://github.com/user-attachments/assets/09aebae8-4db8-4451-bc5c-45cf8e39c59f" />
 
 # 4. Document Understanding
+
+<img width="1615" height="874" alt="Screenshot from 2026-09-11 15-40-14" src="https://github.com/user-attachments/assets/05f4accc-36f7-4715-9c9b-95d3e19d124f" />
+
