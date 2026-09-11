@@ -62,3 +62,8 @@
 
 # 5. Responsible AI
 
+<img width="1539" height="808" alt="Screenshot from 2026-09-11 13-54-07" src="https://github.com/user-attachments/assets/2698ea3e-c5eb-49fb-945e-bff24bef3125" />
+
+<img width="1539" height="808" alt="Screenshot from 2026-09-11 13-54-19" src="https://github.com/user-attachments/assets/dfa6847b-d3c5-4aa3-abf0-e5848a68eca5" />
+
+
