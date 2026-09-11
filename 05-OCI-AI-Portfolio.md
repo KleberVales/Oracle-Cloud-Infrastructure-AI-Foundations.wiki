@@ -28,14 +28,16 @@
 
 # 4. GPUs and Superclusters in OCI
 
-## 4.1 Trustworthy AI
-## 4.2 What are guiding principles for AI to be trustworthy
-## 4.3 AI Needs to Be Lawful
-## 4.4 Human Ethics and Fundamental Rights
-## 4.5 Ethical Principles and Requirements of Responsible AI
-## 4.6 Responsible AI Cycle and Roles
 
 # 5. Responsible AI
+
+## 5.1 Trustworthy AI
+## 5.2 What are guiding principles for AI to be trustworthy
+## 5.3 AI Needs to Be Lawful
+## 5.4 Human Ethics and Fundamental Rights
+## 5.5 Ethical Principles and Requirements of Responsible AI
+## 5.6 Responsible AI Cycle and Roles
+
 
 ---
 
