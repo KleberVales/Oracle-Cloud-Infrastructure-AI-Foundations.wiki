@@ -11,14 +11,14 @@
 
 ## 2.1 Commonly used AI domains
 ## 2.2 Language-Related AI tasks
-## 2.3 Text as data
-## 2.4 Language AI models
+### Text as data
+### Language AI models
 ## 2.5 Speech-Related AI tasks
-## 2.6 Audio and as Data
-## 2.7 Audio and Speech AI models
+### Audio and as Data
+### Audio and Speech AI models
 ## 2.8 Vision-Related AI tasks
-## 2.9 Images as data
-## 2.10 Vision AI models
+### Images as data
+### Vision AI models
 
 # 3. AI vs ML vs DL
 
