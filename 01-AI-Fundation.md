@@ -13,10 +13,10 @@
 ## 2.2 Language-Related AI tasks
 ### Text as data
 ### Language AI models
-## 2.5 Speech-Related AI tasks
+## 2.3 Speech-Related AI tasks
 ### Audio and as Data
 ### Audio and Speech AI models
-## 2.8 Vision-Related AI tasks
+## 2.4 Vision-Related AI tasks
 ### Images as data
 ### Vision AI models
 
