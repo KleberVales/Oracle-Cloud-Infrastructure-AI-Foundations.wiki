@@ -9,7 +9,22 @@
 
 # 2. Introduction to Large Language Models
 
-# 3. Transformers Part-1
+## 2.1 What is a Large Language Model?
+## 2.2 Large Language Model Examples
+## 2.3 Large Language Model Features
+## 2.4 Model Size and Parameters
+
+# 3. Transformers 
+
+## 3.1 Understanding Language for Machines can be tricky
+## 3.2 Recurrent Neural Networks(RNN) - used for input data(sequence)
+## 3.3 But RNNs struggle with Long-Range Dependencies
+## 3.4 Transformers understand relationships between all the words in a sentence
+## 3.5 Attention Mechanism: adds context to the text
+## 3.6 Transformers
+## 3.7 Encoder-Decoder
+## 3.8 Tokens
+## 3.9 Embeddings
 
 # 4. Prompt Engineering
 
