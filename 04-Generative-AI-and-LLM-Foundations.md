@@ -101,4 +101,17 @@
 
 # 4. Prompt Engineering
 
+<img width="1499" height="628" alt="Screenshot from 2026-09-20 12-24-30" src="https://github.com/user-attachments/assets/1c5e7882-2d5e-46f9-a6cb-6bb0c4d444a3" />
+
+<img width="1490" height="766" alt="Screenshot from 2026-09-20 12-25-01" src="https://github.com/user-attachments/assets/77343e76-8c71-49ea-97bd-7d0674c2ca7d" />
+
+<img width="1578" height="775" alt="Screenshot from 2026-09-20 12-25-39" src="https://github.com/user-attachments/assets/e49ecfd2-4eec-4ca0-b5c6-d1a2426377b5" />
+
+<img width="1584" height="808" alt="Screenshot from 2026-09-20 12-26-11" src="https://github.com/user-attachments/assets/cb38985c-cb5f-429d-a698-b99616e066ce" />
+
+<img width="1584" height="808" alt="Screenshot from 2026-09-20 12-26-43" src="https://github.com/user-attachments/assets/4773a9cd-5d21-400e-8cd6-5e0192369190" />
+
+<img width="1584" height="808" alt="Screenshot from 2026-09-20 12-27-07" src="https://github.com/user-attachments/assets/55be1c2f-5acb-441b-9815-ababb5d2ef09" />
+
+
 # 5. Customize LLMs with your data
