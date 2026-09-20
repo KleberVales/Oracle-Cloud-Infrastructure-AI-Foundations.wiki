@@ -1,5 +1,12 @@
 # 1. Introduction to Generative AI
 
+## 1.1 What is generative AI
+## 1.2 What does Generative AI work?
+## 1.3 Machine Learning
+## 1.4 How is Generative AI different from other AI approaches?
+## 1.5 Types of Generative AI Models
+## 1.6 Generative AI Applications
+
 # 2. Introduction to Large Language Models
 
 # 3. Transformers Part-1
