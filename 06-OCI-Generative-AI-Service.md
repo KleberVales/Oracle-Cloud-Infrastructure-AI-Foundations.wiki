@@ -20,6 +20,15 @@
 
 # 3. Select AI
 
+## 3.1 Natural Language Queries Just Ask Your Database
+## 3.2 Agenda
+## 3.3 Autonomous Database Select AI
+## 3.4 Select AI
+## 3.5 Select AI Translates your language into Oracle SQL Language
+## 3.6 Easy to Extend and build new natural language Apps
+## 3.7 Have a conversation to get your questions answered
+## 3.8 SQL Query Generation process flow
+
 ---
 
 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
