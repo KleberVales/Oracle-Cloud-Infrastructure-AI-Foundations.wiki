@@ -115,3 +115,20 @@
 
 
 # 5. Customize LLMs with your data
+
+<img width="1286" height="547" alt="Screenshot from 2026-09-20 12-29-48" src="https://github.com/user-attachments/assets/0f5b057f-553d-4668-99ee-19a489526827" />
+
+<img width="1506" height="759" alt="Screenshot from 2026-09-20 12-30-11" src="https://github.com/user-attachments/assets/fa0bee7d-9e18-4e79-b3fb-371ce4189279" />
+
+<img width="1572" height="762" alt="Screenshot from 2026-09-20 12-30-50" src="https://github.com/user-attachments/assets/632b25cc-fc6e-4fa0-bcd5-b6499ddb548e" />
+
+<img width="1608" height="796" alt="Screenshot from 2026-09-20 12-31-09" src="https://github.com/user-attachments/assets/de883c46-fbc8-4381-8ca3-dd53e9374057" />
+
+<img width="1608" height="796" alt="Screenshot from 2026-09-20 12-31-33" src="https://github.com/user-attachments/assets/3c875b8e-70c7-4a26-9270-78559421c40b" />
+
+<img width="1608" height="796" alt="Screenshot from 2026-09-20 12-31-54" src="https://github.com/user-attachments/assets/1550f5d1-77d7-44a3-a04b-c9cfe35b1911" />
+
+<img width="1608" height="796" alt="Screenshot from 2026-09-20 12-32-25" src="https://github.com/user-attachments/assets/be9c5b8e-a1ab-488d-a2bc-9d832324d6da" />
+
+<img width="1608" height="796" alt="Screenshot from 2026-09-20 12-32-49" src="https://github.com/user-attachments/assets/12a02f8e-016f-4fd5-892a-b722f3031bee" />
+
